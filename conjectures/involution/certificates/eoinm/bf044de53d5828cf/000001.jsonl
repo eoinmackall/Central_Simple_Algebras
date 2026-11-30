@@ -1,0 +1,5 @@
+{"type": "header", "user.id": "eoinm", "user.name": "Eoin  Mackall", "user.email": "eoinmackall@gmail.com", "run_id": "bf044de53d5828cf"}
+{"type": "certificate", "lemma_id": "eoinm/f10774f5cc5bee21/a1dc8e", "hash": "dc3524357ee56476509fe337dad0f197f19f8ff5bdd60f42713398b5967ccee2", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-29T18:04:22Z"}
+{"type": "certificate", "lemma_id": "eoinm/7c71dfd5fec4665a/453233", "hash": "28b8bc4417bf1ea36829c5f4adacbdc220fe73b9df6f6eb0f23eef72db41c16f", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-29T18:08:14Z"}
+{"type": "certificate", "lemma_id": "eoinm/7c71dfd5fec4665a/b23a75", "hash": "279d453e3a937f307584c26e8c1abd368c97e4f60b76c2c9e7cb15404ec4a9f4", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-29T18:11:01Z"}
+{"type": "certificate", "lemma_id": "eoinm/7c71dfd5fec4665a/e7b3ac", "hash": "6b9615446015231f3123cece16e7c5e20aefa1c55769f67ae3b6a8402587ac01", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-29T18:17:57Z"}
