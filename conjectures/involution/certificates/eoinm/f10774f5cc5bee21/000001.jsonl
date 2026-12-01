@@ -116,3 +116,5 @@
 {"type": "certificate", "lemma_id": "eoinm/f10774f5cc5bee21/f71840", "hash": "3e00a4494e0c195df7073ae11dbe95162cbd60304f853f5770e30619089668f7", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-30T14:24:54Z"}
 {"type": "certificate", "lemma_id": "eoinm/f10774f5cc5bee21/f15e18", "hash": "2d5e07a46be570266efa02e3820f4ee29e185ae327fe4e9639b68f7f1ad5bd1f", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-30T15:12:39Z"}
 {"type": "certificate", "lemma_id": "eoinm/f10774f5cc5bee21/76ba11", "hash": "48752463dffb28a0b9832dc968b146e921869fa35af4596c43f1c2525afc5910", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-30T16:36:20Z"}
+{"type": "certificate", "lemma_id": "eoinm/f10774f5cc5bee21/04ecc4", "hash": "aa0b52d5bf101a833797ea74cf066e1720e59c5dd8575e04474641f8b25374c5", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-30T17:00:51Z"}
+{"type": "certificate", "lemma_id": "eoinm/f10774f5cc5bee21/5996ee", "hash": "a3cf68628029c27e06ce1c681750353a989099d0aaa87f308e5b84ab735a0ddf", "verifier": "eoinm", "model": "Qwen/Qwen3.8-27B-FP8", "date": "2026-11-30T17:25:19Z"}
