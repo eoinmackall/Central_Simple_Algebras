@@ -9,3 +9,28 @@
 # statement = '''
 # The full, self-contained statement, with its hypotheses.'''
 # source = "Where it comes from"
+
+[noether_lefschetz]
+slogan = "Noether-Lefschetz theorem"
+statement = '''
+Let $d \geq 4$ and let $X \subset \mathbb{P}^3_{\mathbb{C}}$
+be a very general smooth surface of degree $d$.
+
+Then the restriction homomorphism
+$$
+\operatorname{Pic}(\mathbb{P}^3_{\mathbb{C}})
+\longrightarrow \operatorname{Pic}(X)
+$$
+is an isomorphism. In particular,
+$$
+\operatorname{Pic}(X) = \mathbb{Z}[\mathcal{O}_X(1)].
+$$
+
+Every line bundle on $X$ is isomorphic to
+$\mathcal{O}_X(m)$ for a unique integer $m$.
+
+Here, very general means outside a countable union
+of proper Zariski-closed subsets of the parameter
+space of smooth degree $d$ surfaces.
+'''
+source = "Griffiths and Harris, Math. Ann. 271 (1985), 31-51, Theorem (*)"

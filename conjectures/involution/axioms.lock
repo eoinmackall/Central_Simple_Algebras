@@ -1,4 +1,9 @@
 {
-  "axioms": {},
+  "axioms": {
+    "noether_lefschetz": {
+      "hash": "aa494b657e26ea664f147a42a6ec4c18116fedbe14773d2001b872d22c597b1a",
+      "status": "active"
+    }
+  },
   "version": 1
 }
